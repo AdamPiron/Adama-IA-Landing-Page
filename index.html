@@ -481,9 +481,9 @@
   .jobs details[open] .toggle::before { transform: translate(-50%, -50%) rotate(0deg); }
   @media (prefers-reduced-motion: reduce) { .jobs .toggle::before, .jobs .toggle::after { transition: none; } }
   /* ===== Colours: Warm stone (light background, glass kept) ===== */
-  :root { --bg: #f7f5f2; --text: #1d1a17; --muted: #6b645c; --accent: #3b3632; --deep: #1f1c19;
+  :root { --bg: #ece7df; --text: #1d1a17; --muted: #6b645c; --accent: #3b3632; --deep: #1f1c19;
     --pro-ink: #3b3632; --own-ink: #8a6c52; --pro-bg: rgba(236,232,226,.45); --own-bg: rgba(244,234,222,.45);
-    --b1: rgba(228,210,186,.60); --b2: rgba(234,204,198,.50); --b3: rgba(204,216,198,.50); --b4: rgba(208,220,234,.50); }
+    --b1: rgba(186,166,142,.78); --b2: rgba(158,147,134,.65); --b3: rgba(207,190,166,.78); --b4: rgba(145,136,125,.60); }
   body { background: var(--bg); color: var(--text); }
   body::before { background:
       radial-gradient(36vmax 36vmax at 12% 18%, var(--b1), transparent 60%),
@@ -510,6 +510,8 @@
   .hero .socials + .cta-row { margin-top: 24px; }
   /* ===== Closing block: the sentence stays on one line on desktop ===== */
   @media (min-width: 721px) { .final { padding-left: 32px; padding-right: 32px; } .final > p { white-space: nowrap; } }
+  /* ===== Bottom card: stronger gradient ===== */
+  .final.final-solid { background: linear-gradient(135deg, #6a6058 0%, #3b3632 45%, #141210 100%); }
 </style>
 </head>
 <body>
