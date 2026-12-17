@@ -508,6 +508,8 @@
   .social svg { width: 15px; height: 15px; flex: none; fill: currentColor; }
   .social.mail svg { fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linejoin: round; }
   .hero .socials + .cta-row { margin-top: 24px; }
+  /* ===== Closing block: the sentence stays on one line on desktop ===== */
+  @media (min-width: 721px) { .final { padding-left: 32px; padding-right: 32px; } .final > p { white-space: nowrap; } }
 </style>
 </head>
 <body>
@@ -739,7 +741,7 @@
 
     <div class="final final-solid">
       <h2>Let's make it happen</h2>
-      <p>I'd be curious to talk about your priorities, your needs, and where I could help.</p>
+      <p>I would be curious to talk about your priorities, your needs, and where I could help.</p>
       <a href="https://wa.me/33665659622" target="_blank" rel="noopener" class="btn">Get in touch →</a>
       <div class="contacts">
         <a href="mailto:pironadam@gmail.com">Email</a>
